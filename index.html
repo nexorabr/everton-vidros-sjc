@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Vidraçaria Everton Vidros | São José dos Campos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--ink:#14161a;--y:#f2c200;--b:#8cc4e4;--paper:#eef0f1;--tx:#1b1e22}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Manrope,sans-serif;background:var(--paper);color:var(--tx);line-height:1.55;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Big Shoulders Display',sans-serif;text-transform:uppercase;line-height:.95;letter-spacing:.01em}
+.w{width:min(1120px,100% - 40px);margin:0 auto}
+.btn{display:inline-block;background:var(--y);color:var(--ink);font-weight:800;padding:16px 24px;text-decoration:none;font-size:1.02rem;border-radius:2px}
+.btn.o{background:none;color:#fff;border:2px solid var(--b)}
+.dark{background:var(--ink);color:#fff}
+.kick{font-weight:800;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:#6a5600;margin-bottom:12px}
+.dark .kick{color:var(--y)}
+.stripe{height:14px;background:repeating-linear-gradient(-45deg,var(--y) 0 18px,var(--ink) 18px 36px)}
+section{padding:72px 0}
+h2{font-size:clamp(2.4rem,7vw,4rem);margin-bottom:28px}
+/* topo */
+.top{display:grid;grid-template-columns:minmax(0,1fr);}
+.top .tx{padding:36px 20px 44px}
+.top h1{font-size:clamp(3.2rem,15vw,7rem);font-weight:900}
+.top h1 em{font-style:normal;color:var(--y)}
+.top p.l{margin:20px 0 26px;font-size:1.1rem;color:#d4d8dc;max-width:34em}
+.nota{display:flex;gap:14px;align-items:center;margin-top:26px;border-top:1px solid #333;padding-top:20px}
+.nota b{font-family:'Big Shoulders Display';font-size:3rem;color:var(--y);line-height:1}
+.nota span{font-size:.92rem;color:#c3c8cd}
+.top .pic img{width:100%;height:100%;object-fit:cover;max-height:560px}
+.bar{background:var(--ink);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:10px;position:sticky;top:0;z-index:5;border-bottom:3px solid var(--y)}
+.bar b{font-family:'Big Shoulders Display';font-size:1.3rem;text-transform:uppercase}
+.bar .btn{padding:9px 14px;font-size:.85rem}
+/* servicos */
+.sv{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-bottom:44px;background:#fff}
+.sv .pic img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.sv .tx{padding:26px 22px 30px}
+.sv h3{font-size:2.3rem;margin-bottom:10px}
+.sv .n{font-family:'Big Shoulders Display';font-weight:900;color:#2a6f96;font-size:1.4rem}
+.sv p{margin-bottom:18px;color:#454a50}
+.sv .btn{padding:12px 18px;font-size:.92rem}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover}
+/* passos */
+.ps{display:grid;gap:0;grid-template-columns:minmax(0,1fr);counter-reset:p}
+.ps div{border-top:2px solid #3a3f46;padding:26px 0}
+.ps div:before{counter-increment:p;content:"0" counter(p);font-family:'Big Shoulders Display';font-weight:900;font-size:4.2rem;color:var(--y);line-height:1;display:block}
+.ps h3{font-size:1.9rem;margin:6px 0 8px}
+.ps p{color:#c3c8cd}
+/* avaliacoes */
+.rv{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+.rv blockquote{background:#fff;border-left:6px solid var(--b);padding:22px;white-space:pre-line}
+.rv cite{display:block;margin-top:12px;font-style:normal;font-weight:800;font-size:.9rem}
+.rv .st{color:#b58f00;letter-spacing:2px;margin-bottom:8px}
+/* pedido */
+form fieldset{border:0;padding:0;display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+form legend{font-family:'Big Shoulders Display';text-transform:uppercase;font-size:1.7rem;margin-bottom:12px}
+form label{display:block}
+form fieldset label{border:2px solid #3a3f46;padding:14px 16px;cursor:pointer;font-weight:700}
+form label:has(input[type=checkbox]:checked){background:var(--y);color:var(--ink);border-color:var(--y)}
+form label:has(:focus-visible){outline:3px solid var(--b)}
+form input[type=checkbox]{margin-right:10px;accent-color:#14161a}
+form input[type=text]{width:100%;padding:14px;margin:8px 0 18px;font:inherit;border:2px solid #3a3f46;background:#fff;color:var(--ink)}
+[data-msg]{background:#23262b;color:#d4d8dc;padding:16px;margin-bottom:18px;font-size:.95rem}
+form>label[for]{margin-top:22px;font-weight:700}
+/* duvidas */
+details{border-top:2px solid var(--ink);padding:20px 0}
+details:last-child{border-bottom:2px solid var(--ink)}
+summary{font-weight:800;font-size:1.1rem;cursor:pointer}
+details p{margin-top:10px;color:#454a50}
+/* info */
+.info{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.info table{border-collapse:collapse;width:100%}
+.info td{padding:9px 0;border-bottom:1px solid #333}
+.info td:last-child{text-align:right;color:var(--y);font-weight:700}
+.info .pic img{width:100%;aspect-ratio:4/3;object-fit:cover}
+footer{background:#0b0c0e;color:#9aa0a6;padding:28px 20px 90px;font-size:.85rem;text-align:center}
+.fix{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fix.on{transform:none}
+.fix .btn{display:block;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+@media(min-width:820px){
+ .top{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:640px}
+ .top .tx{padding:80px 56px 60px max(20px,calc((100vw - 1120px)/2))}
+ .top .pic img{max-height:none}
+ .sv{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+ .sv:nth-child(even) .pic{order:2}
+ .sv .tx{align-self:center;padding:40px}
+ .gal{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .ps{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+ .rv{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .info{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fix{display:none}
+}
+</style></head><body>
+<div class="bar"><b>Everton Vidros</b><a data-btn data-botao-topo class="btn" href="https://wa.me/5512982308971?text=Oi%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento" target="_blank" rel="noopener">Orçamento</a></div>
+<header class="top dark">
+ <div class="tx">
+  <p class="kick" data-abre="0">Vidraçaria em São José dos Campos</p>
+  <h1 data-abre="1">Vidro <em>sob medida</em> para o seu banheiro</h1>
+  <p class="l" data-abre="2">Box, espelho e divisória, feitos e instalados pela equipe do Everton. Mande uma mensagem e peça seu orçamento.</p>
+  <div data-cta-topo data-abre="3"><a data-btn class="btn" href="https://wa.me/5512982308971?text=Oi%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento" target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div>
+  <div class="nota" data-abre="4"><b>4,8</b><span>nota no Google<br>57 avaliações de clientes</span></div>
+ </div>
+ <div class="pic"><img src="img/hero.jpg" alt="Box de vidro com perfil preto instalado em banheiro" width="1100" height="1400"></div>
+</header>
+<div class="stripe"></div>
+
+<section><div class="w">
+ <p class="kick">O que fazemos</p><h2>Serviços</h2>
+ <div class="sv"><div class="pic" data-entra="foto"><div class="pic"><img src="img/box-correr.jpg" alt="Box de vidro de correr" loading="lazy" width="1100" height="1300"></div></div><div class="tx"><span class="n">01</span><h3>Box de correr</h3><p>Box de vidro para banheiro com portas de correr, instalado sob medida no seu espaço.</p><a data-btn class="btn" href="https://wa.me/5512982308971?text=Oi%2C%20quero%20or%C3%A7amento%20de%20box%20de%20correr" target="_blank" rel="noopener">Orçamento de box</a></div></div>
+ <div class="sv"><div class="pic" data-entra="foto"><div class="pic"><img src="img/box-preto.jpg" alt="Box com perfil preto" loading="lazy" width="1100" height="1300"></div></div><div class="tx"><span class="n">02</span><h3>Box com perfil preto</h3><p>Acabamento preto que marca o banheiro. Vidro do piso ao teto, com ferragem combinando.</p><a data-btn class="btn" href="https://wa.me/5512982308971?text=Oi%2C%20quero%20or%C3%A7amento%20de%20box%20com%20perfil%20preto" target="_blank" rel="noopener">Orçamento de box</a></div></div>
+ <div class="sv"><div class="pic" data-entra="foto"><div class="pic"><img src="img/espelho.jpg" alt="Espelho grande em banheiro com duas cubas" loading="lazy" width="1100" height="1300"></div></div><div class="tx"><span class="n">03</span><h3>Espelhos</h3><p>Espelho de parede inteira, da bancada ao teto, cortado na medida do ambiente.</p><a data-btn class="btn" href="https://wa.me/5512982308971?text=Oi%2C%20quero%20or%C3%A7amento%20de%20espelho" target="_blank" rel="noopener">Orçamento de espelho</a></div></div>
+ <div class="sv"><div class="pic" data-entra="foto"><div class="pic"><img src="img/led.jpg" alt="Espelho com moldura de LED sobre penteadeira" loading="lazy" width="1100" height="1300"></div></div><div class="tx"><span class="n">04</span><h3>Espelho com LED</h3><p>Espelho com moldura iluminada para penteadeira, quarto ou camarim.</p><a data-btn class="btn" href="https://wa.me/5512982308971?text=Oi%2C%20quero%20or%C3%A7amento%20de%20espelho%20com%20LED" target="_blank" rel="noopener">Orçamento de espelho</a></div></div>
+ <div class="sv"><div class="pic" data-entra="foto"><div class="pic"><img src="img/divisorias.jpg" alt="Divisórias de banheiro com portas" loading="lazy" width="1100" height="1300"></div></div><div class="tx"><span class="n">05</span><h3>Divisórias de banheiro</h3><p>Divisórias com porta para banheiros de uso coletivo, como empresas e comércio.</p><a data-btn class="btn" href="https://wa.me/5512982308971?text=Oi%2C%20quero%20or%C3%A7amento%20de%20divis%C3%B3rias" target="_blank" rel="noopener">Orçamento de divisórias</a></div></div>
+</div></section>
+
+<section class="dark"><div class="w">
+ <p class="kick">Trabalhos feitos</p><h2>Obras da equipe</h2>
+ <div class="gal"><img src="img/g1.jpg" alt="Detalhe de box de vidro" loading="lazy" width="800" height="1000"><img src="img/g2.jpg" alt="Box preto e piso do banheiro" loading="lazy" width="800" height="1000"><img src="img/g3.jpg" alt="Espelho com teto iluminado" loading="lazy" width="800" height="1000"><img src="img/g4.jpg" alt="Penteadeira branca com espelho" loading="lazy" width="800" height="1000"><img src="img/g5.jpg" alt="Portas das divisórias" loading="lazy" width="800" height="1000"><img src="img/g6.jpg" alt="Box de correr visto de perto" loading="lazy" width="800" height="1000"></div>
+</div></section>
+
+<section><div class="w">
+ <p class="kick">Como funciona</p><h2>Três passos</h2>
+ <div class="ps" style="--c:1">
+  <div><h3 style="color:var(--ink)">Mande mensagem</h3><p style="color:#454a50">Chame no WhatsApp e conte o que precisa. Pode mandar foto do local.</p></div>
+  <div><h3 style="color:var(--ink)">Receba o orçamento</h3><p style="color:#454a50">A equipe passa o orçamento do serviço para você analisar.</p></div>
+  <div><h3 style="color:var(--ink)">Serviço feito</h3><p style="color:#454a50">Fechado o orçamento, a equipe faz a instalação no seu endereço.</p></div>
+ </div>
+</div></section>
+
+<section class="dark"><div class="w">
+ <p class="kick">Quem já contratou</p><h2>Quem deu 5 estrelas</h2>
+ <div class="rv">
+  <blockquote style="color:var(--ink)"><div class="st">★★★★★</div>Excelente qualidade do produto, vendedores atenciosos e com prontidão em atender às duvidas. Na instalação os profissionais foram organizados e desmonstraram dominio sobre o assunto. Recomendo muito!<cite>Karina G., no Google</cite></blockquote>
+  <blockquote style="color:var(--ink)"><div class="st">★★★★★</div>Excelentes profissionais.
+Qualidade absurda e preço justo.
+
+Se você que precisa de uma equipe com eficiência e qualidade, contrate o Everton.
+
+Com certeza voltarei a solicitar o seu trabalho oportunidades futuras.
+
+Obrigado.<cite>Leonardo R., no Google</cite></blockquote>
+  <blockquote style="color:var(--ink)"><div class="st">★★★★★</div>Foi super rápido, preço bom e muito atencioso.<cite>Rayanne R., no Google</cite></blockquote>
+  <blockquote style="color:var(--ink)"><div class="st">★★★★★</div>Ótimo profissional, me passou o orçamento e acabei fechando o serviço , fechei com o Éverton em uma segunda feira , quando passaram 7 dias,  na segunda-feira seguinte ele já entregou o serviço !! Valeu Éverton vc é fera<cite>Gabriel C., no Google</cite></blockquote>
+  <blockquote style="color:var(--ink)"><div class="st">★★★★★</div>Ótimo serviço, pessoal muito prestativo.<cite>Jose B., no Google</cite></blockquote>
+ </div>
+</div></section>
+
+<section><div class="w" style="max-width:720px">
+ <p class="kick">Orçamento</p><h2>Monte o pedido de orçamento</h2>
+ <form data-pedido="5512982308971" data-oi="Oi, Everton! Vim pelo site e quero" data-verbo="pedir" data-vazio="pedir um orçamento" data-fim="Pode me passar um orçamento?">
+  <fieldset><legend>O que você precisa?</legend>
+   <label><input type="checkbox" value="box de correr" checked>Box de correr</label>
+   <label><input type="checkbox" value="box com perfil preto">Box com perfil preto</label>
+   <label><input type="checkbox" value="espelho">Espelho</label>
+   <label><input type="checkbox" value="espelho com LED">Espelho com LED</label>
+   <label><input type="checkbox" value="divisórias de banheiro">Divisórias de banheiro</label>
+  </fieldset>
+  <label for="det">Bairro e o que precisa</label><input id="det" type="text" maxlength="160" placeholder="Ex.: bairro, medidas, banheiro novo ou reforma">
+  <p data-msg aria-live="polite">Oi, Everton! Vim pelo site e quero pedir um orçamento.</p>
+  <a data-btn data-envia class="btn" href="https://wa.me/5512982308971" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section style="padding-top:0"><div class="w" style="max-width:720px">
+ <p class="kick">Dúvidas</p><h2>Perguntas</h2>
+ <details><summary>Como peço um orçamento?</summary><p>Monte o pedido acima ou chame direto no WhatsApp (12) 98230-8971. Se puder, mande foto do local.</p></details>
+ <details><summary>Onde vocês atendem?</summary><p>A vidraçaria fica em São José dos Campos. Para saber se atendem o seu bairro, pergunte no WhatsApp.</p></details>
+ <details><summary>Qual o horário de atendimento?</summary><p>De segunda a sexta, das 8h às 17h. Sábado e domingo fechado.</p></details>
+ <details><summary>Quanto custa?</summary><p>Depende da medida e do modelo. Pergunte no WhatsApp para receber o orçamento.</p></details>
+ <details><summary>Vocês fazem a instalação?</summary><p>Sim, clientes relatam a instalação feita pela equipe nas avaliações do Google. Combine os detalhes no WhatsApp.</p></details>
+</div></section>
+
+<section class="dark"><div class="w info">
+ <div><p class="kick">Horário e endereço</p><h2>Venha ou chame</h2>
+  <table><tr><td>Segunda a sexta</td><td>08:00 – 17:00</td></tr><tr><td>Sábado</td><td>Fechado</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table>
+  <p style="margin:22px 0">R. Itabaiana, 584<br>Conj. Res. Trinta e Um de Marco<br>São José dos Campos – SP, 12237-540</p>
+  <a data-btn class="btn" href="https://wa.me/5512982308971?text=Oi%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+ <div class="pic"><img src="img/oficina.jpg" alt="Entrada da oficina com banner da Everton Vidros" loading="lazy" width="1100" height="900"></div>
+</div></section>
+<footer>Vidraçaria Everton Vidros · São José dos Campos – SP · (12) 98230-8971</footer>
+<div class="fix" id="fix"><a data-btn class="btn" href="https://wa.me/5512982308971?text=Oi%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento" target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fix').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
